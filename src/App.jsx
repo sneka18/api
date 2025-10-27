@@ -55,7 +55,6 @@ function SimpleCRUD() {
         ))}
       </ul>
     </div>
-  );
-}
+  );}
 
 export default SimpleCRUD;
